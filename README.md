@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name: Aishwarya R** |  | **Reg. No.:  212225040013** |  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:3.12.26** | | **Batch / Section:26OD2200** | |
 
 ---
 
@@ -87,18 +87,12 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
+<img width="921" height="381" alt="image" src="https://github.com/user-attachments/assets/16d33b86-8211-464e-87c3-d96b8e31831a" />
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
 
 ### B. KCL – Current measurements
+<img width="921" height="388" alt="image" src="https://github.com/user-attachments/assets/e90d380b-0138-466b-a9fe-f2409bee5226" />
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
 
 ## CALCULATIONS
 
